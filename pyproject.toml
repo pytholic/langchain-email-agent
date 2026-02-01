@@ -1,0 +1,23 @@
+[project]
+name = "langchain-email-agent"
+version = "0.1.0"
+description = "An email agent with langchain."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "langchain>=1.2.6",
+    "python-dotenv>=1.2.1",
+    "langgraph>=1.0.7",
+    "langgraph-cli>=0.4.12",
+    "langchain-google-genai>=4.2.0",
+    "langsmith>=0.6.4",
+    "langgraph-api>=0.7.13",
+    "langchain-ollama>=1.0.1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
